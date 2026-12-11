@@ -1,0 +1,122 @@
+{
+  "_submission_metadata": {
+    "artifact_type": "historical_gmail_delivery_evidence",
+    "source_database": "data/evidenceflow_delivery.db",
+    "sanitized": true,
+    "notes": "Historical audit extract from DeliveryLedger confirming interactive rejection on earlier runs (run-3fe6ec4b76b2, run-849470788149) and two human-approved Gmail deliveries: run-063c54490c0a (plain-text report, 2026-12-11T05:40:08Z) and run-f7e4f57fc76d (final multipart HTML + plain-text report, 2026-12-11T06:27:56Z). Personal recipient addresses redacted."
+  },
+  "approvals": [
+    {
+      "approval_id": 1,
+      "run_id": "run-3fe6ec4b76b2",
+      "recipient": "<REDACTED_EMAIL>",
+      "subject": "[EvidenceFlow Approval Required] What is the effect of metformin on cardiovascular outcomes in human adults with type 2 diabetes m...",
+      "content_fingerprint": "fa1f6866073ed9159496584fe4c443aa981a558de6f6626693b8ce0dba1ca513",
+      "decision": "rejected",
+      "approved_at": "2026-12-11T04:45:56.944988+00:00",
+      "created_at": "2026-12-11T04:45:56.944988+00:00"
+    },
+    {
+      "approval_id": 2,
+      "run_id": "run-849470788149",
+      "recipient": "<REDACTED_EMAIL>",
+      "subject": "[EvidenceFlow Approval Required] What is the effect of metformin on cardiovascular outcomes in human adults with type 2 diabetes m...",
+      "content_fingerprint": "51db40a397567a65b8301cca1d36245e40a3cfe850786e29223fb994fa2e3f53",
+      "decision": "rejected",
+      "approved_at": "2026-12-11T05:14:49.539296+00:00",
+      "created_at": "2026-12-11T05:14:49.539296+00:00"
+    },
+    {
+      "approval_id": 3,
+      "run_id": "run-063c54490c0a",
+      "recipient": "<REDACTED_EMAIL>",
+      "subject": "[EvidenceFlow Approval Required] What is the effect of metformin on cardiovascular outcomes in human adults with type 2 diabetes m...",
+      "content_fingerprint": "3a5912ff777b297a7ea3f30546c35c51c89d1a5ff5f84220094fa783a15ecdb3",
+      "decision": "approved",
+      "approved_at": "2026-12-11T05:40:06.688408+00:00",
+      "created_at": "2026-12-11T05:40:06.688408+00:00"
+    },
+    {
+      "approval_id": 4,
+      "run_id": "run-f7e4f57fc76d",
+      "recipient": "<REDACTED_EMAIL>",
+      "subject": "EvidenceFlow Clinical Literature Screening Report: What is the effect of metformin on cardiovascular outcomes in human adults with type 2 diabe...",
+      "content_fingerprint": "43150f9c8718dfe19385f238f1fbac4b470888293b1c181e9461d2adbb36028f",
+      "decision": "approved",
+      "approved_at": "2026-12-11T06:27:53.803527+00:00",
+      "created_at": "2026-12-11T06:27:53.804529+00:00"
+    }
+  ],
+  "deliveries": [
+    {
+      "delivery_key": "98d9e5d7809791d087b17cf148c3464d15996eefffa179cafa4750f6f6daa175",
+      "run_id": "run-063c54490c0a",
+      "approval_id": 3,
+      "content_fingerprint": "3a5912ff777b297a7ea3f30546c35c51c89d1a5ff5f84220094fa783a15ecdb3",
+      "recipient": "<REDACTED_EMAIL>",
+      "status": "sent",
+      "gmail_message_id": "1a2639dafc0dd365",
+      "error": null,
+      "attempt_count": 1,
+      "retryable": 0,
+      "created_at": "2026-12-11T05:40:06.688408+00:00",
+      "updated_at": "2026-12-11T05:40:08.381479+00:00"
+    },
+    {
+      "delivery_key": "439fdcbc526f291341353ee39b3cb30055f6fcae1f957fe0513af880189a9cbe",
+      "run_id": "run-f7e4f57fc76d",
+      "approval_id": 4,
+      "content_fingerprint": "43150f9c8718dfe19385f238f1fbac4b470888293b1c181e9461d2adbb36028f",
+      "recipient": "<REDACTED_EMAIL>",
+      "status": "sent",
+      "gmail_message_id": "1a263c97268cfafc",
+      "error": null,
+      "attempt_count": 1,
+      "retryable": 0,
+      "created_at": "2026-12-11T06:27:53.804529+00:00",
+      "updated_at": "2026-12-11T06:27:56.255367+00:00"
+    }
+  ],
+  "delivery_attempts": [
+    {
+      "attempt_id": 1,
+      "delivery_key": "98d9e5d7809791d087b17cf148c3464d15996eefffa179cafa4750f6f6daa175",
+      "attempt_number": 1,
+      "status": "sending",
+      "gmail_message_id": null,
+      "error": null,
+      "retryable": 0,
+      "recorded_at": "2026-12-11T05:40:06.688408+00:00"
+    },
+    {
+      "attempt_id": 2,
+      "delivery_key": "98d9e5d7809791d087b17cf148c3464d15996eefffa179cafa4750f6f6daa175",
+      "attempt_number": 1,
+      "status": "sent",
+      "gmail_message_id": "1a2639dafc0dd365",
+      "error": null,
+      "retryable": 0,
+      "recorded_at": "2026-12-11T05:40:08.381479+00:00"
+    },
+    {
+      "attempt_id": 3,
+      "delivery_key": "439fdcbc526f291341353ee39b3cb30055f6fcae1f957fe0513af880189a9cbe",
+      "attempt_number": 1,
+      "status": "sending",
+      "gmail_message_id": null,
+      "error": null,
+      "retryable": 0,
+      "recorded_at": "2026-12-11T06:27:53.804529+00:00"
+    },
+    {
+      "attempt_id": 4,
+      "delivery_key": "439fdcbc526f291341353ee39b3cb30055f6fcae1f957fe0513af880189a9cbe",
+      "attempt_number": 1,
+      "status": "sent",
+      "gmail_message_id": "1a263c97268cfafc",
+      "error": null,
+      "retryable": 0,
+      "recorded_at": "2026-12-11T06:27:56.255367+00:00"
+    }
+  ]
+}

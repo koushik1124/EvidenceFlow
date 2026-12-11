@@ -1,0 +1,802 @@
+{
+  "_submission_metadata": {
+    "artifact_type": "historical_live_evaluation_snapshot",
+    "source_file": "artifacts/evaluations/query_3_live_pubmed.json",
+    "sanitized": true,
+    "notes": "Historical live PubMed run (run-a987a76f5cfc, 2026-12-10T17:30:54Z; 24 live PubMed records, 0 included, 19 excluded, 5 needs review) captured prior to the multipart HTML email update. Recipient email addresses redacted; fresh Query 3 run will be executed live during interview."
+  },
+  "run_id": "run-a987a76f5cfc",
+  "request": {
+    "question": "Which recent PubMed trials investigate metformin and cardiovascular outcomes in adults with type 2 diabetes?",
+    "population": "Adults with type 2 diabetes",
+    "intervention": "Metformin",
+    "outcomes": [
+      "Cardiovascular outcomes"
+    ],
+    "publication_date_range": {
+      "start_year": 2015,
+      "end_year": 2026
+    },
+    "requested_sources": [
+      "pubmed"
+    ]
+  },
+  "status": "awaiting_approval",
+  "search_date_utc": "2026-12-10T17:30:54.498925+00:00",
+  "recent_definition": "pdat:2015-01-01..2026-12-31",
+  "retrieval_completeness": "complete",
+  "source_errors": {},
+  "evidence_table": [
+    {
+      "source_id": "PMID:32936780",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "32936780",
+      "title": "Metformin Should Not Be Used to Treat Prediabetes.",
+      "publication_year": 2020,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32936780/",
+      "study_design": "other",
+      "human_or_animal": "human",
+      "total_sample_size": null,
+      "decision": "exclude",
+      "intervention_role": "unclear",
+      "reasons": [
+        "Excluded: study design 'other' is not a randomized trial.",
+        "Total sample size is missing.",
+        "population_relevance: could not confirm target concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: Metformin mentioned without establishing a randomized intervention arm.",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "comparator",
+        "total_sample_size",
+        "event_counts",
+        "follow_up",
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:32936780:title",
+        "PMID:32936780:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:38763510",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "38763510",
+      "title": "Efficacy and Safety of Metformin and Atorvastatin Combination Therapy vs. Monotherapy with Either Drug in Type 2 Diabetes Mellitus and Dyslipidemia Patients (ATOMIC): Double-Blinded Randomized Controlled Trial.",
+      "publication_year": 2024,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38763510/",
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 185,
+      "decision": "needs_review",
+      "intervention_role": "target_intervention",
+      "reasons": [
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (target_intervention): Target intervention confirmed (Metformin and Atorvastatin Combination Therapy vs Monotherapy with Either Drug).",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "confidence_interval"
+      ],
+      "evidence_references": [
+        "PMID:38763510:title",
+        "PMID:38763510:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:26377054",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "26377054",
+      "title": "Long-term effects of lifestyle intervention or metformin on diabetes development and microvascular complications over 15-year follow-up: the Diabetes Prevention Program Outcomes Study.",
+      "publication_year": 2015,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26377054/",
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 2776,
+      "decision": "needs_review",
+      "intervention_role": "unclear",
+      "reasons": [
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Intensive lifestyle intervention or metformin') without establishing a specific Metformin arm.",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [],
+      "evidence_references": [
+        "PMID:26377054:title",
+        "PMID:26377054:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:38619822",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "38619822",
+      "title": "Sodium-Glucose Cotransporter-2 Inhibitors vs Sulfonylureas for Gout Prevention Among Patients With Type 2 Diabetes Receiving Metformin.",
+      "publication_year": 2024,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38619822/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 34604,
+      "decision": "exclude",
+      "intervention_role": "background_therapy",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "follow_up",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:38619822:title",
+        "PMID:38619822:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:39900873",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "39900873",
+      "title": "Inpatient Metformin Utilization and Post-hospitalization Clinical Outcomes: An Observational Cohort Study.",
+      "publication_year": 2025,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39900873/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 67162,
+      "decision": "exclude",
+      "intervention_role": "unclear",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [],
+      "evidence_references": [
+        "PMID:39900873:title",
+        "PMID:39900873:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:39236318",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "39236318",
+      "title": "Association Between Metformin Use in Early Gestational or Type 2 Diabetes in Pregnancy and Preterm Preeclampsia.",
+      "publication_year": 2024,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39236318/",
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 831,
+      "decision": "needs_review",
+      "intervention_role": "unclear",
+      "reasons": [
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Metformin 1,000 mg twice daily added to insulin treatment') without establishing a specific Metformin arm.",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:39236318:title",
+        "PMID:39236318:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:39521399",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "39521399",
+      "title": "Stopping Versus Continuing Metformin in Patients With Advanced CKD: A Nationwide Scottish Target Trial Emulation Study.",
+      "publication_year": 2025,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39521399/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 4278,
+      "decision": "exclude",
+      "intervention_role": "unclear",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: could not confirm target concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:39521399:title",
+        "PMID:39521399:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:34514692",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "34514692",
+      "title": "Long-term effects of dapagliflozin plus saxagliptin versus glimepiride on a background of metformin in patients with type 2 diabetes: Results of a 104-week extension to a 52-week randomized, phase 3 study and liver fat MRI substudy.",
+      "publication_year": 2022,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34514692/",
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 382,
+      "decision": "exclude",
+      "intervention_role": "background_therapy",
+      "reasons": [
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [],
+      "evidence_references": [
+        "PMID:34514692:title",
+        "PMID:34514692:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:34957859",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "34957859",
+      "title": "Metformin improves skeletal muscle microvascular insulin resistance in metabolic syndrome.",
+      "publication_year": 2022,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34957859/",
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 11,
+      "decision": "exclude",
+      "intervention_role": "target_intervention",
+      "reasons": [
+        "Excluded: sample size 11 is below 51.",
+        "population_relevance: could not confirm target concept(s) type_2_diabetes.",
+        "intervention_relevance (target_intervention): Target intervention confirmed for Metformin.",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "confidence_interval"
+      ],
+      "evidence_references": [
+        "PMID:34957859:title",
+        "PMID:34957859:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:40494433",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "40494433",
+      "title": "Metformin protects against insulin resistance-related dementia risk involving restored microglial homeostasis.",
+      "publication_year": 2025,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/40494433/",
+      "study_design": "observational",
+      "human_or_animal": "animal",
+      "total_sample_size": null,
+      "decision": "exclude",
+      "intervention_role": "unclear",
+      "reasons": [
+        "Excluded: non-human or mixed study population (animal).",
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "Total sample size is missing.",
+        "population_relevance: could not confirm target concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "comparator",
+        "total_sample_size",
+        "event_counts",
+        "follow_up",
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:40494433:title",
+        "PMID:40494433:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:36596641",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "36596641",
+      "title": "Cardiovascular and renal outcomes among patients with type 2 diabetes using SGLT2 inhibitors added to metformin: a population-based cohort study from the UK.",
+      "publication_year": 2023,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36596641/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 57264,
+      "decision": "exclude",
+      "intervention_role": "background_therapy",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.",
+        "cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:36596641:title",
+        "PMID:36596641:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:39641916",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "39641916",
+      "title": "Metformin Treatment With or Without Mediterranean Diet for the Prevention of Age-Related Diseases in People With Metabolic Syndrome: The MeMeMe Randomized Trial.",
+      "publication_year": 2025,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39641916/",
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 1442,
+      "decision": "needs_review",
+      "intervention_role": "unclear",
+      "reasons": [
+        "population_relevance: could not confirm target concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Metformin (1,700 mg/day) with or without Mediterranean diet intervention') without establishing a specific Metformin arm.",
+        "cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:39641916:title",
+        "PMID:39641916:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:32647053",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "32647053",
+      "title": "Effects of Liraglutide on Cardiovascular Outcomes in Type 2 Diabetes Patients With and Without Baseline Metformin Use: Post Hoc Analyses of the LEADER Trial.",
+      "publication_year": 2020,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32647053/",
+      "study_design": null,
+      "human_or_animal": null,
+      "total_sample_size": null,
+      "decision": "exclude",
+      "intervention_role": "background_therapy",
+      "reasons": [
+        "Human population status is unknown or missing.",
+        "Study design is unknown or missing.",
+        "Total sample size is missing.",
+        "population_relevance: extracted value is missing.",
+        "intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.",
+        "cardiovascular_outcome_relevance: extracted value is missing."
+      ],
+      "missing_fields": [
+        "study_design",
+        "human_or_animal",
+        "population",
+        "intervention",
+        "comparator",
+        "total_sample_size",
+        "outcome",
+        "event_counts",
+        "follow_up",
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:32647053:title"
+      ]
+    },
+    {
+      "source_id": "PMID:41223492",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "41223492",
+      "title": "Empagliflozin versus metformin for glucose variability and metabolic outcomes in drug-naïve type 2 diabetes: The EMPA-FIT study.",
+      "publication_year": 2026,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41223492/",
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 46,
+      "decision": "exclude",
+      "intervention_role": "active_comparator",
+      "reasons": [
+        "Excluded: sample size 46 is below 51.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (active_comparator): Active comparator role: study compared the effects of empagliflozin was evaluated against Metformin (metformin on GV and metabolic outcomes) as comparator arm; requires human confirmation.",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "event_counts"
+      ],
+      "evidence_references": [
+        "PMID:41223492:title",
+        "PMID:41223492:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:39122360",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "39122360",
+      "title": "Synergistic association of sodium-glucose cotransporter-2 inhibitor and metformin on liver and non-liver complications in patients with type 2 diabetes mellitus and metabolic dysfunction-associated steatotic liver disease.",
+      "publication_year": 2024,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39122360/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": null,
+      "decision": "exclude",
+      "intervention_role": "background_therapy",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "Total sample size is missing.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.",
+        "cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'."
+      ],
+      "missing_fields": [
+        "total_sample_size",
+        "event_counts",
+        "follow_up",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:39122360:title",
+        "PMID:39122360:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:38864127",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "38864127",
+      "title": "[Cardiovascular safety of sitagliptin added to metformin in real world patients with type 2 diabetes].",
+      "publication_year": 2024,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38864127/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 10832,
+      "decision": "exclude",
+      "intervention_role": "background_therapy",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.",
+        "cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:38864127:title",
+        "PMID:38864127:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:30672083",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "30672083",
+      "title": "Metformin use and cardiovascular events in patients with type 2 diabetes and chronic kidney disease.",
+      "publication_year": 2019,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30672083/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 4038,
+      "decision": "exclude",
+      "intervention_role": "unclear",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "follow_up",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:30672083:title",
+        "PMID:30672083:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:41205146",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "41205146",
+      "title": "Metformin to Improve Walking Performance in Lower Extremity Peripheral Artery Disease: The PERMET Randomized Clinical Trial.",
+      "publication_year": 2026,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41205146/",
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 202,
+      "decision": "needs_review",
+      "intervention_role": "target_intervention",
+      "reasons": [
+        "population_relevance: could not confirm target concept(s) type_2_diabetes.",
+        "intervention_relevance (target_intervention): Target intervention confirmed for Metformin.",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "event_counts"
+      ],
+      "evidence_references": [
+        "PMID:41205146:title",
+        "PMID:41205146:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:41705652",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "41705652",
+      "title": "Associations of metformin and sulfonylurea on vascular complications in early- and late-onset type 2 diabetes: A cohort study.",
+      "publication_year": 2026,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41705652/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 41352,
+      "decision": "exclude",
+      "intervention_role": "unclear",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).",
+        "cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "follow_up"
+      ],
+      "evidence_references": [
+        "PMID:41705652:title",
+        "PMID:41705652:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:34247911",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "34247911",
+      "title": "Comparing cardiovascular benefits between GLP-1 receptor agonists and SGLT2 inhibitors as an add-on to metformin among patients with type 2 diabetes: A retrospective cohort study.",
+      "publication_year": 2021,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34247911/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 13006,
+      "decision": "exclude",
+      "intervention_role": "background_therapy",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.",
+        "cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:34247911:title",
+        "PMID:34247911:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:32868349",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "32868349",
+      "title": "Metformin discontinuation in patients beginning second-line glucose-lowering therapy: results from the global observational DISCOVER study programme.",
+      "publication_year": 2020,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32868349/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 15992,
+      "decision": "exclude",
+      "intervention_role": "unclear",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "comparator",
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:32868349:title",
+        "PMID:32868349:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:32801130",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "32801130",
+      "title": "Risk of Anemia With Metformin Use in Type 2 Diabetes: A MASTERMIND Study.",
+      "publication_year": 2020,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32801130/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 8925,
+      "decision": "exclude",
+      "intervention_role": "unclear",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:32801130:title",
+        "PMID:32801130:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:42835393",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "42835393",
+      "title": "Early insulin combined with metformin therapy and long-term risks of cardiovascular disease, kidney disease, and cancer in newly diagnosed type 2 diabetes: a real-world cohort study in China.",
+      "publication_year": 2026,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42835393/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 19908,
+      "decision": "exclude",
+      "intervention_role": "unclear",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).",
+        "cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:42835393:title",
+        "PMID:42835393:abstract"
+      ]
+    },
+    {
+      "source_id": "PMID:38591334",
+      "source_type": "pubmed",
+      "is_synthetic": false,
+      "pmid": "38591334",
+      "title": "Sodium Glucose Transporter 2 Inhibitors Versus Metformin on Cardiovascular and Renal Outcomes in Patients With Diabetes With Low Cardiovascular Risk: A Nationwide Cohort Study.",
+      "publication_year": 2024,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38591334/",
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 38496,
+      "decision": "exclude",
+      "intervention_role": "unclear",
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: could not confirm target concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).",
+        "cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "follow_up",
+        "p_value"
+      ],
+      "evidence_references": [
+        "PMID:38591334:title",
+        "PMID:38591334:abstract"
+      ]
+    }
+  ],
+  "included_source_ids": [],
+  "excluded_source_ids": [
+    "PMID:32936780",
+    "PMID:38619822",
+    "PMID:39900873",
+    "PMID:39521399",
+    "PMID:34514692",
+    "PMID:34957859",
+    "PMID:40494433",
+    "PMID:36596641",
+    "PMID:32647053",
+    "PMID:41223492",
+    "PMID:39122360",
+    "PMID:38864127",
+    "PMID:30672083",
+    "PMID:41705652",
+    "PMID:34247911",
+    "PMID:32868349",
+    "PMID:32801130",
+    "PMID:42835393",
+    "PMID:38591334"
+  ],
+  "needs_review_source_ids": [
+    "PMID:38763510",
+    "PMID:26377054",
+    "PMID:39236318",
+    "PMID:39641916",
+    "PMID:41205146"
+  ],
+  "synthetic_synthesis": "Synthetic test-fixture retrieval was not requested for this run.",
+  "pubmed_synthesis": "Zero of 24 retrieved record(s) met all deterministic inclusion criteria:\n- PMID:32936780 (exclude): Excluded: study design 'other' is not a randomized trial.; Total sample size is missing.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin mentioned without establishing a randomized intervention arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38763510 (needs_review): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed (Metformin and Atorvastatin Combination Therapy vs Monotherapy with Either Drug).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:26377054 (needs_review): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Intensive lifestyle intervention or metformin') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38619822 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39900873 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39236318 (needs_review): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Metformin 1,000 mg twice daily added to insulin treatment') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39521399 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:34514692 (exclude): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:34957859 (exclude): Excluded: sample size 11 is below 51.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed for Metformin.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:40494433 (exclude): Excluded: non-human or mixed study population (animal).; Excluded: study design 'observational' is not a randomized trial.; Total sample size is missing.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:36596641 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:39641916 (needs_review): population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Metformin (1,700 mg/day) with or without Mediterranean diet intervention') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:32647053 (exclude): Human population status is unknown or missing.; Study design is unknown or missing.; Total sample size is missing.; population_relevance: extracted value is missing.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: extracted value is missing.\n- PMID:41223492 (exclude): Excluded: sample size 46 is below 51.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (active_comparator): Active comparator role: study compared the effects of empagliflozin was evaluated against Metformin (metformin on GV and metabolic outcomes) as comparator arm; requires human confirmation.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39122360 (exclude): Excluded: study design 'observational' is not a randomized trial.; Total sample size is missing.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:38864127 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:30672083 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:41205146 (needs_review): population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed for Metformin.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:41705652 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:34247911 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:32868349 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:32801130 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:42835393 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38591334 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.",
+  "plain_language_summary": "Research Question: Which recent PubMed trials investigate metformin and cardiovascular outcomes in adults with type 2 diabetes?\nScreening Overview: 0 included, 19 excluded, 5 needs review (out of 24 screened record(s)).\n\n## Live PubMed Evidence\nZero of 24 retrieved record(s) met all deterministic inclusion criteria:\n- PMID:32936780 (exclude): Excluded: study design 'other' is not a randomized trial.; Total sample size is missing.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin mentioned without establishing a randomized intervention arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38763510 (needs_review): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed (Metformin and Atorvastatin Combination Therapy vs Monotherapy with Either Drug).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:26377054 (needs_review): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Intensive lifestyle intervention or metformin') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38619822 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39900873 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39236318 (needs_review): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Metformin 1,000 mg twice daily added to insulin treatment') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39521399 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:34514692 (exclude): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:34957859 (exclude): Excluded: sample size 11 is below 51.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed for Metformin.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:40494433 (exclude): Excluded: non-human or mixed study population (animal).; Excluded: study design 'observational' is not a randomized trial.; Total sample size is missing.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:36596641 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:39641916 (needs_review): population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Metformin (1,700 mg/day) with or without Mediterranean diet intervention') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:32647053 (exclude): Human population status is unknown or missing.; Study design is unknown or missing.; Total sample size is missing.; population_relevance: extracted value is missing.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: extracted value is missing.\n- PMID:41223492 (exclude): Excluded: sample size 46 is below 51.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (active_comparator): Active comparator role: study compared the effects of empagliflozin was evaluated against Metformin (metformin on GV and metabolic outcomes) as comparator arm; requires human confirmation.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39122360 (exclude): Excluded: study design 'observational' is not a randomized trial.; Total sample size is missing.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:38864127 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:30672083 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:41205146 (needs_review): population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed for Metformin.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:41705652 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:34247911 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:32868349 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:32801130 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:42835393 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38591334 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n\n## Synthetic Test-Fixture Evidence (Fictional — Not Clinical Evidence)\nSynthetic test-fixture retrieval was not requested for this run.\n\n## Screening Disposition\nZero of 24 retrieved record(s) met all deterministic inclusion criteria:\n- PMID:32936780 (exclude): Excluded: study design 'other' is not a randomized trial.; Total sample size is missing.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin mentioned without establishing a randomized intervention arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38763510 (needs_review): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed (Metformin and Atorvastatin Combination Therapy vs Monotherapy with Either Drug).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:26377054 (needs_review): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Intensive lifestyle intervention or metformin') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38619822 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39900873 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39236318 (needs_review): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Metformin 1,000 mg twice daily added to insulin treatment') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39521399 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:34514692 (exclude): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:34957859 (exclude): Excluded: sample size 11 is below 51.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed for Metformin.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:40494433 (exclude): Excluded: non-human or mixed study population (animal).; Excluded: study design 'observational' is not a randomized trial.; Total sample size is missing.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:36596641 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:39641916 (needs_review): population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Metformin (1,700 mg/day) with or without Mediterranean diet intervention') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:32647053 (exclude): Human population status is unknown or missing.; Study design is unknown or missing.; Total sample size is missing.; population_relevance: extracted value is missing.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: extracted value is missing.\n- PMID:41223492 (exclude): Excluded: sample size 46 is below 51.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (active_comparator): Active comparator role: study compared the effects of empagliflozin was evaluated against Metformin (metformin on GV and metabolic outcomes) as comparator arm; requires human confirmation.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39122360 (exclude): Excluded: study design 'observational' is not a randomized trial.; Total sample size is missing.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:38864127 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:30672083 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:41205146 (needs_review): population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed for Metformin.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:41705652 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:34247911 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:32868349 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:32801130 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:42835393 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38591334 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.",
+  "claims": [],
+  "critic_reports": [
+    {
+      "passed": true,
+      "issues": [],
+      "revision_instructions": [],
+      "revision_number": 0
+    }
+  ],
+  "revision_count": 0,
+  "critic_passed": true,
+  "limitations_and_disclosures": [
+    "Zero retrieved studies met all deterministic eligibility criteria.",
+    "Records held as needs_review due to population relevance uncertainty: PMID:39641916, PMID:41205146.",
+    "Records held as needs_review due to intervention role uncertainty: PMID:26377054, PMID:39236318, PMID:39641916.",
+    "Records held as needs_review due to outcome relevance or specificity uncertainty: PMID:38763510, PMID:26377054, PMID:39236318, PMID:41205146.",
+    "Needs-review record(s) missing outcome/statistical details (missing p-values, confidence intervals, or event counts alone do not determine ineligibility): PMID:38763510 (event_counts, confidence_interval); PMID:39236318 (p_value); PMID:39641916 (event_counts, confidence_interval, p_value); PMID:41205146 (event_counts).",
+    "Zero evidence claims were generated (0 qualifying studies); Critic validation checked 0 claims and does not represent substantive evidence validation."
+  ],
+  "state_history": [
+    {
+      "from_status": "initialized",
+      "to_status": "retrieving",
+      "reason": "Starting retrieval across requested sources.",
+      "timestamp": "2026-12-10T17:30:54.498925Z"
+    },
+    {
+      "from_status": "retrieving",
+      "to_status": "screening",
+      "reason": "Retrieved 24 record(s) (completeness=complete).",
+      "timestamp": "2026-12-10T17:31:03.306471Z"
+    },
+    {
+      "from_status": "screening",
+      "to_status": "summarizing",
+      "reason": "Screened 24 record(s): 0 included, 19 excluded, 5 needs review.",
+      "timestamp": "2026-12-10T17:34:24.327762Z"
+    },
+    {
+      "from_status": "summarizing",
+      "to_status": "critiquing",
+      "reason": "Auditing draft synthesis (revision=0).",
+      "timestamp": "2026-12-10T17:34:24.327762Z"
+    },
+    {
+      "from_status": "critiquing",
+      "to_status": "awaiting_approval",
+      "reason": "Synthesis passed CriticAgent validation; awaiting human approval.",
+      "timestamp": "2026-12-10T17:34:24.332876Z"
+    }
+  ],
+  "draft_email": {
+    "recipient": "<REDACTED_EMAIL>",
+    "subject": "[EvidenceFlow Approval Required] Which recent PubMed trials investigate metformin and cardiovascular outcomes in adults with type...",
+    "body": "EvidenceFlow Research Synthesis Draft (Awaiting Human Approval)\nRun ID: run-a987a76f5cfc\nResearch Question: Which recent PubMed trials investigate metformin and cardiovascular outcomes in adults with type 2 diabetes?\nSearch Date (UTC): 2026-12-10T17:30:54.498925+00:00\nRecent Window Definition: pdat:2015-01-01..2026-12-31\nRetrieval Completeness: complete\nCritic Validation: NOT APPLICABLE - ZERO CLAIMS (no qualifying claims to validate)\n\n=== LIVE PUBMED SYNTHESIS ===\nZero of 24 retrieved record(s) met all deterministic inclusion criteria:\n- PMID:32936780 (exclude): Excluded: study design 'other' is not a randomized trial.; Total sample size is missing.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin mentioned without establishing a randomized intervention arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38763510 (needs_review): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed (Metformin and Atorvastatin Combination Therapy vs Monotherapy with Either Drug).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:26377054 (needs_review): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Intensive lifestyle intervention or metformin') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38619822 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39900873 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39236318 (needs_review): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Metformin 1,000 mg twice daily added to insulin treatment') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39521399 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:34514692 (exclude): population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:34957859 (exclude): Excluded: sample size 11 is below 51.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed for Metformin.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:40494433 (exclude): Excluded: non-human or mixed study population (animal).; Excluded: study design 'observational' is not a randomized trial.; Total sample size is missing.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:36596641 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:39641916 (needs_review): population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Metformin (1,700 mg/day) with or without Mediterranean diet intervention') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:32647053 (exclude): Human population status is unknown or missing.; Study design is unknown or missing.; Total sample size is missing.; population_relevance: extracted value is missing.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: extracted value is missing.\n- PMID:41223492 (exclude): Excluded: sample size 46 is below 51.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (active_comparator): Active comparator role: study compared the effects of empagliflozin was evaluated against Metformin (metformin on GV and metabolic outcomes) as comparator arm; requires human confirmation.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39122360 (exclude): Excluded: study design 'observational' is not a randomized trial.; Total sample size is missing.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:38864127 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:30672083 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:41205146 (needs_review): population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed for Metformin.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:41705652 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:34247911 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:32868349 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:32801130 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:42835393 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38591334 (exclude): Excluded: study design 'observational' is not a randomized trial.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n\n=== SYNTHETIC TEST-FIXTURE SYNTHESIS (FICTIONAL — NOT CLINICAL EVIDENCE) ===\nSynthetic test-fixture retrieval was not requested for this run.\n\n=== GROUNDED CLAIMS & CITATIONS ===\n- No grounded study claims (zero qualifying studies or withheld).\n\n=== SCREENED EVIDENCE TABLE ===\n- PMID:32936780 [LIVE_PUBMED] (2020, n=NR) -> EXCLUDE: Excluded: study design 'other' is not a randomized trial.; Total sample size is missing.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin mentioned without establishing a randomized intervention arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38763510 [LIVE_PUBMED] (2024, n=185) -> NEEDS_REVIEW: population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed (Metformin and Atorvastatin Combination Therapy vs Monotherapy with Either Drug).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:26377054 [LIVE_PUBMED] (2015, n=2776) -> NEEDS_REVIEW: population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Intensive lifestyle intervention or metformin') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38619822 [LIVE_PUBMED] (2024, n=34604) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39900873 [LIVE_PUBMED] (2025, n=67162) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39236318 [LIVE_PUBMED] (2024, n=831) -> NEEDS_REVIEW: population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Metformin 1,000 mg twice daily added to insulin treatment') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39521399 [LIVE_PUBMED] (2025, n=4278) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:34514692 [LIVE_PUBMED] (2022, n=382) -> EXCLUDE: population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:34957859 [LIVE_PUBMED] (2022, n=11) -> EXCLUDE: Excluded: sample size 11 is below 51.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed for Metformin.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:40494433 [LIVE_PUBMED] (2025, n=NR) -> EXCLUDE: Excluded: non-human or mixed study population (animal).; Excluded: study design 'observational' is not a randomized trial.; Total sample size is missing.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:36596641 [LIVE_PUBMED] (2023, n=57264) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:39641916 [LIVE_PUBMED] (2025, n=1442) -> NEEDS_REVIEW: population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: multiple medications mentioned ('Metformin (1,700 mg/day) with or without Mediterranean diet intervention') without establishing a specific Metformin arm.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:32647053 [LIVE_PUBMED] (2020, n=NR) -> EXCLUDE: Human population status is unknown or missing.; Study design is unknown or missing.; Total sample size is missing.; population_relevance: extracted value is missing.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: extracted value is missing.\n- PMID:41223492 [LIVE_PUBMED] (2026, n=46) -> EXCLUDE: Excluded: sample size 46 is below 51.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (active_comparator): Active comparator role: study compared the effects of empagliflozin was evaluated against Metformin (metformin on GV and metabolic outcomes) as comparator arm; requires human confirmation.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:39122360 [LIVE_PUBMED] (2024, n=NR) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; Total sample size is missing.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:38864127 [LIVE_PUBMED] (2024, n=10832) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:30672083 [LIVE_PUBMED] (2019, n=4038) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:41205146 [LIVE_PUBMED] (2026, n=202) -> NEEDS_REVIEW: population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (target_intervention): Target intervention confirmed for Metformin.; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:41705652 [LIVE_PUBMED] (2026, n=41352) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:34247911 [LIVE_PUBMED] (2021, n=13006) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (background_therapy): Excluded: Metformin appears only as background or add-on therapy rather than the randomized intervention.; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n- PMID:32868349 [LIVE_PUBMED] (2020, n=15992) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:32801130 [LIVE_PUBMED] (2020, n=8925) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:42835393 [LIVE_PUBMED] (2026, n=19908) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; population_relevance: matched normalized concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: insufficient specific evidence for confident relevance match.\n- PMID:38591334 [LIVE_PUBMED] (2024, n=38496) -> EXCLUDE: Excluded: study design 'observational' is not a randomized trial.; population_relevance: could not confirm target concept(s) type_2_diabetes.; intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).; cardiovascular_outcome_relevance: matched specific non-generic term(s) 'cardiovascular'.\n\n=== LIMITATIONS & DISCLOSURES ===\n- Zero retrieved studies met all deterministic eligibility criteria.\n- Records held as needs_review due to population relevance uncertainty: PMID:39641916, PMID:41205146.\n- Records held as needs_review due to intervention role uncertainty: PMID:26377054, PMID:39236318, PMID:39641916.\n- Records held as needs_review due to outcome relevance or specificity uncertainty: PMID:38763510, PMID:26377054, PMID:39236318, PMID:41205146.\n- Needs-review record(s) missing outcome/statistical details (missing p-values, confidence intervals, or event counts alone do not determine ineligibility): PMID:38763510 (event_counts, confidence_interval); PMID:39236318 (p_value); PMID:39641916 (event_counts, confidence_interval, p_value); PMID:41205146 (event_counts).\n- Zero evidence claims were generated (0 qualifying studies); Critic validation checked 0 claims and does not represent substantive evidence validation."
+  }
+}

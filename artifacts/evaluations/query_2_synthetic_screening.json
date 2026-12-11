@@ -1,0 +1,429 @@
+{
+  "run_id": "run-be8f3e0e3e99",
+  "request": {
+    "question": "Which synthetic studies qualify under the screening rules?",
+    "population": "Adults with type 2 diabetes",
+    "intervention": "Metformin",
+    "outcomes": [
+      "Cardiovascular outcomes"
+    ],
+    "publication_date_range": null,
+    "requested_sources": [
+      "synthetic"
+    ]
+  },
+  "status": "awaiting_approval",
+  "search_date_utc": "2026-12-11T07:12:44.977483+00:00",
+  "recent_definition": null,
+  "retrieval_completeness": "complete",
+  "source_errors": {},
+  "evidence_table": [
+    {
+      "source_id": "SYN001",
+      "source_type": "synthetic",
+      "is_synthetic": true,
+      "pmid": null,
+      "title": "Metformin and cardiovascular events in adults with type 2 diabetes",
+      "publication_year": 2019,
+      "source_url": null,
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 240,
+      "decision": "include",
+      "intervention_role": "target_intervention",
+      "intervention": "metformin",
+      "comparator": "placebo",
+      "outcome": "composite of cardiovascular death, myocardial infarction and stroke",
+      "follow_up": "18 months",
+      "event_counts": {
+        "metformin": 12,
+        "placebo": 20
+      },
+      "confidence_interval": null,
+      "p_value": null,
+      "reasons": [
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (target_intervention): Target intervention confirmed for Metformin.",
+        "cardiovascular_outcome_relevance: matched normalized concept(s) cardiovascular_events."
+      ],
+      "missing_fields": [
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "SYN001:title",
+        "SYN001:abstract"
+      ]
+    },
+    {
+      "source_id": "SYN002",
+      "source_type": "synthetic",
+      "is_synthetic": true,
+      "pmid": null,
+      "title": "Cardiovascular outcomes with metformin compared with placebo",
+      "publication_year": 2022,
+      "source_url": null,
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 320,
+      "decision": "include",
+      "intervention_role": "target_intervention",
+      "intervention": "metformin",
+      "comparator": "placebo",
+      "outcome": "cardiovascular death, myocardial infarction or stroke",
+      "follow_up": "18 months",
+      "event_counts": {
+        "metformin": 24,
+        "placebo": 16
+      },
+      "confidence_interval": null,
+      "p_value": null,
+      "reasons": [
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (target_intervention): Target intervention confirmed (metformin vs placebo).",
+        "cardiovascular_outcome_relevance: matched normalized concept(s) cardiovascular_events."
+      ],
+      "missing_fields": [
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "SYN002:title",
+        "SYN002:abstract"
+      ]
+    },
+    {
+      "source_id": "SYN003",
+      "source_type": "synthetic",
+      "is_synthetic": true,
+      "pmid": null,
+      "title": "Metformin and cardiovascular events in a randomized adult diabetes trial",
+      "publication_year": 2021,
+      "source_url": null,
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": null,
+      "decision": "needs_review",
+      "intervention_role": "target_intervention",
+      "intervention": "metformin",
+      "comparator": "placebo",
+      "outcome": "myocardial infarction or stroke",
+      "follow_up": null,
+      "event_counts": null,
+      "confidence_interval": null,
+      "p_value": null,
+      "reasons": [
+        "Total sample size is missing.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (target_intervention): Target intervention confirmed (metformin vs placebo).",
+        "cardiovascular_outcome_relevance: matched normalized concept(s) cardiovascular_events."
+      ],
+      "missing_fields": [
+        "total_sample_size",
+        "event_counts",
+        "follow_up",
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "SYN003:title",
+        "SYN003:abstract"
+      ]
+    },
+    {
+      "source_id": "SYN004",
+      "source_type": "synthetic",
+      "is_synthetic": true,
+      "pmid": null,
+      "title": "Earlier randomized metformin cardiovascular trial",
+      "publication_year": 2014,
+      "source_url": null,
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 180,
+      "decision": "exclude",
+      "intervention_role": "target_intervention",
+      "intervention": "metformin",
+      "comparator": "usual care",
+      "outcome": "myocardial infarction",
+      "follow_up": "18 months",
+      "event_counts": {
+        "metformin": 6,
+        "usual-care": 8
+      },
+      "confidence_interval": null,
+      "p_value": null,
+      "reasons": [
+        "Excluded: publication year 2014 precedes mandatory baseline 2015.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (target_intervention): Target intervention confirmed (metformin vs usual care).",
+        "cardiovascular_outcome_relevance: matched normalized concept(s) cardiovascular_events."
+      ],
+      "missing_fields": [
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "SYN004:title",
+        "SYN004:abstract"
+      ]
+    },
+    {
+      "source_id": "SYN005",
+      "source_type": "synthetic",
+      "is_synthetic": true,
+      "pmid": null,
+      "title": "Metformin and cardiovascular injury in a mouse model",
+      "publication_year": 2020,
+      "source_url": null,
+      "study_design": null,
+      "human_or_animal": "animal",
+      "total_sample_size": 80,
+      "decision": "exclude",
+      "intervention_role": "unclear",
+      "intervention": "metformin",
+      "comparator": "vehicle",
+      "outcome": "myocardial injury",
+      "follow_up": null,
+      "event_counts": null,
+      "confidence_interval": null,
+      "p_value": null,
+      "reasons": [
+        "Excluded: non-human or mixed study population (animal).",
+        "Study design is unknown or missing.",
+        "population_relevance: could not confirm target concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: Metformin mentioned without establishing a randomized intervention arm.",
+        "cardiovascular_outcome_relevance: could not confirm target concept(s) cardiovascular_events."
+      ],
+      "missing_fields": [
+        "study_design",
+        "event_counts",
+        "follow_up",
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "SYN005:title",
+        "SYN005:abstract"
+      ]
+    },
+    {
+      "source_id": "SYN006",
+      "source_type": "synthetic",
+      "is_synthetic": true,
+      "pmid": null,
+      "title": "A small randomized cardiovascular trial of metformin",
+      "publication_year": 2023,
+      "source_url": null,
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 50,
+      "decision": "exclude",
+      "intervention_role": "target_intervention",
+      "intervention": "metformin",
+      "comparator": "placebo",
+      "outcome": "stroke",
+      "follow_up": "18 months",
+      "event_counts": {
+        "metformin": 1,
+        "placebo": 1
+      },
+      "confidence_interval": null,
+      "p_value": null,
+      "reasons": [
+        "Excluded: sample size 50 is below 51.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (target_intervention): Target intervention confirmed (metformin vs placebo).",
+        "cardiovascular_outcome_relevance: matched normalized concept(s) cardiovascular_events."
+      ],
+      "missing_fields": [
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "SYN006:title",
+        "SYN006:abstract"
+      ]
+    },
+    {
+      "source_id": "SYN007",
+      "source_type": "synthetic",
+      "is_synthetic": true,
+      "pmid": null,
+      "title": "Metformin use and cardiovascular events in an observational cohort",
+      "publication_year": 2024,
+      "source_url": null,
+      "study_design": "observational",
+      "human_or_animal": "human",
+      "total_sample_size": 600,
+      "decision": "exclude",
+      "intervention_role": "unclear",
+      "intervention": "metformin users",
+      "comparator": "patients receiving usual care without metformin",
+      "outcome": "myocardial infarction or stroke",
+      "follow_up": null,
+      "event_counts": null,
+      "confidence_interval": null,
+      "p_value": null,
+      "reasons": [
+        "Excluded: study design 'observational' is not a randomized trial.",
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (unclear): Unclear intervention role: Metformin exposure appears observational or non-randomized (not established as a randomized intervention).",
+        "cardiovascular_outcome_relevance: matched normalized concept(s) cardiovascular_events."
+      ],
+      "missing_fields": [
+        "event_counts",
+        "follow_up",
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "SYN007:title",
+        "SYN007:abstract"
+      ]
+    },
+    {
+      "source_id": "SYN008",
+      "source_type": "synthetic",
+      "is_synthetic": true,
+      "pmid": null,
+      "title": "Randomized metformin study of cardiovascular events",
+      "publication_year": 2020,
+      "source_url": null,
+      "study_design": "randomized_trial",
+      "human_or_animal": "human",
+      "total_sample_size": 160,
+      "decision": "include",
+      "intervention_role": "target_intervention",
+      "intervention": "metformin",
+      "comparator": "placebo",
+      "outcome": "myocardial infarction or stroke",
+      "follow_up": "12 months",
+      "event_counts": {
+        "metformin": 6,
+        "placebo": 7
+      },
+      "confidence_interval": null,
+      "p_value": null,
+      "reasons": [
+        "population_relevance: matched normalized concept(s) type_2_diabetes.",
+        "intervention_relevance (target_intervention): Target intervention confirmed for Metformin.",
+        "cardiovascular_outcome_relevance: matched normalized concept(s) cardiovascular_events."
+      ],
+      "missing_fields": [
+        "confidence_interval",
+        "p_value"
+      ],
+      "evidence_references": [
+        "SYN008:title",
+        "SYN008:abstract"
+      ]
+    }
+  ],
+  "included_source_ids": [
+    "SYN001",
+    "SYN002",
+    "SYN008"
+  ],
+  "excluded_source_ids": [
+    "SYN004",
+    "SYN005",
+    "SYN006",
+    "SYN007"
+  ],
+  "needs_review_source_ids": [
+    "SYN003"
+  ],
+  "synthetic_synthesis": "Included 3 synthetic test-fixture study/studies (fictional records — not real clinical evidence):\n- [Synthetic fixture] SYN001 (2019, n=240 over 18 months) reported composite of cardiovascular death, myocardial infarction and stroke (metformin: 12/120 vs placebo: 20/120; confidence interval not reported; p-value not reported).\n- [Synthetic fixture] SYN002 (2022, n=320 over 18 months) reported cardiovascular death, myocardial infarction or stroke (metformin: 24/160 vs placebo: 16/160; confidence interval not reported; p-value not reported).\n- [Synthetic fixture] SYN008 (2020, n=160 over 12 months) reported myocardial infarction or stroke (metformin: 6/80 vs placebo: 7/80; confidence interval not reported; p-value not reported).",
+  "pubmed_synthesis": "Live PubMed search was not requested for this run.",
+  "plain_language_summary": "Research Question: Which synthetic studies qualify under the screening rules?\nScreening Overview: 3 included, 4 excluded, 1 needs review (out of 8 screened record(s)).\n\n## Live PubMed Evidence\nLive PubMed search was not requested for this run.\n\n## Synthetic Test-Fixture Evidence (Fictional — Not Clinical Evidence)\nIncluded 3 synthetic test-fixture study/studies (fictional records — not real clinical evidence):\n- [Synthetic fixture] SYN001 (2019, n=240 over 18 months) reported composite of cardiovascular death, myocardial infarction and stroke (metformin: 12/120 vs placebo: 20/120; confidence interval not reported; p-value not reported).\n- [Synthetic fixture] SYN002 (2022, n=320 over 18 months) reported cardiovascular death, myocardial infarction or stroke (metformin: 24/160 vs placebo: 16/160; confidence interval not reported; p-value not reported).\n- [Synthetic fixture] SYN008 (2020, n=160 over 12 months) reported myocardial infarction or stroke (metformin: 6/80 vs placebo: 7/80; confidence interval not reported; p-value not reported).\n\n## Statistical Caveats\nResults are reported per study without quantitative pooling. Missing confidence intervals or p-values preclude confirming statistical significance or clinical efficacy.",
+  "claims": [
+    {
+      "claim_id": "claim-1",
+      "claim_text": "[Synthetic fixture] SYN001 (2019, n=240 over 18 months) reported composite of cardiovascular death, myocardial infarction and stroke (metformin: 12/120 vs placebo: 20/120; confidence interval not reported; p-value not reported).",
+      "citations": [
+        {
+          "source_id": "SYN001",
+          "evidence_reference": "SYN001:abstract",
+          "quoted_text": "This synthetic randomized, placebo-controlled trial enrolled 240 adults aged 40 to 75 years with type 2 diabetes"
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-2",
+      "claim_text": "[Synthetic fixture] SYN002 (2022, n=320 over 18 months) reported cardiovascular death, myocardial infarction or stroke (metformin: 24/160 vs placebo: 16/160; confidence interval not reported; p-value not reported).",
+      "citations": [
+        {
+          "source_id": "SYN002",
+          "evidence_reference": "SYN002:abstract",
+          "quoted_text": "In this synthetic randomized, placebo-controlled trial, 320 adults with type 2 diabetes were randomized equally to metformin or placebo alongside usual care"
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-3",
+      "claim_text": "[Synthetic fixture] SYN008 (2020, n=160 over 12 months) reported myocardial infarction or stroke (metformin: 6/80 vs placebo: 7/80; confidence interval not reported; p-value not reported).",
+      "citations": [
+        {
+          "source_id": "SYN008",
+          "evidence_reference": "SYN008:abstract",
+          "quoted_text": "This synthetic randomized placebo-controlled trial enrolled 160 adults with type 2 diabetes, with 80 randomized to each arm"
+        }
+      ]
+    }
+  ],
+  "critic_reports": [
+    {
+      "passed": true,
+      "issues": [],
+      "revision_instructions": [],
+      "revision_number": 0,
+      "llm_audit_attempted": false,
+      "llm_audit_succeeded": null,
+      "llm_audit_status": "not_configured",
+      "llm_audit_note": null
+    }
+  ],
+  "revision_count": 0,
+  "critic_passed": true,
+  "limitations_and_disclosures": [
+    "Synthetic test-fixture records (SYN*) are fictional evaluation abstracts and must not be treated as real clinical evidence.",
+    "Confidence intervals and/or p-values were not reported for included study/studies SYN001, SYN002, SYN008; statistical significance cannot be confirmed.",
+    "Included studies span heterogeneous endpoints/follow-up durations and may show mixed event counts; findings are summarized per study without pooling.",
+    "Records held as needs_review due to missing required eligibility data: SYN003 (total_sample_size).",
+    "Needs-review record(s) missing outcome/statistical details (missing p-values, confidence intervals, or event counts alone do not determine ineligibility): SYN003 (event_counts, follow_up, confidence_interval, p_value)."
+  ],
+  "state_history": [
+    {
+      "from_status": "initialized",
+      "to_status": "retrieving",
+      "reason": "Starting retrieval across requested sources.",
+      "timestamp": "2026-12-11T07:12:44.977483Z"
+    },
+    {
+      "from_status": "retrieving",
+      "to_status": "screening",
+      "reason": "Retrieved 8 record(s) (completeness=complete).",
+      "timestamp": "2026-12-11T07:12:44.992538Z"
+    },
+    {
+      "from_status": "screening",
+      "to_status": "summarizing",
+      "reason": "Screened 8 record(s): 3 included, 4 excluded, 1 needs review.",
+      "timestamp": "2026-12-11T07:12:45.028754Z"
+    },
+    {
+      "from_status": "summarizing",
+      "to_status": "critiquing",
+      "reason": "Auditing draft synthesis (revision=0).",
+      "timestamp": "2026-12-11T07:12:45.028754Z"
+    },
+    {
+      "from_status": "critiquing",
+      "to_status": "awaiting_approval",
+      "reason": "Synthesis passed CriticAgent validation; awaiting human approval.",
+      "timestamp": "2026-12-11T07:12:45.028754Z"
+    }
+  ],
+  "draft_email": null
+}

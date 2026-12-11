@@ -1,0 +1,55 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+.Python
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging / build outputs
+build/
+dist/
+*.egg-info/
+
+# SQLite and generated databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+
+# OAuth tokens, credentials, and secrets
+.secrets/
+credentials.json
+token.json
+gmail_token.json
+tokens/
+*client_secret*.json
+*.pem
+*.key
+
+# Generated evaluation and trace artifacts
+artifacts/evaluations/*
+artifacts/traces/*
+!artifacts/evaluations/.gitkeep
+!artifacts/traces/.gitkeep
+!artifacts/evaluations/query_1_synthetic_synthesis.json
+!artifacts/evaluations/query_2_synthetic_screening.json
+!artifacts/evaluations/query_3_live_pubmed_sanitized.json
+!artifacts/evaluations/gmail_demo_delivery_sanitized.json
+!artifacts/traces/query_1.jsonl
+!artifacts/traces/query_2.jsonl
