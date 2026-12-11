@@ -229,17 +229,6 @@ Architecture refinement, bug diagnosis, test suite expansion, HTML/plain-text em
 
 ---
 
-## 5–10 Minute Technical Walkthrough Guide (Interview)
-
-1. **Minute 0:00–1:30 — Problem & Safety Architecture (`README.md`, `schemas/models.py`, `workflow.py`):** Show the Mermaid state-machine diagram; highlight zero LangGraph/autonomous tool use, strict Pydantic boundaries, and separation between LLM extraction (`EligibilityAgent`) and deterministic rule decisions (`DeterministicEligibilityEvaluator`).
-2. **Minute 1:30–3:00 — Retrieval & Screening Determinism (`retrieval/`, `core/eligibility.py`, `query_1` & `query_2`):** Explain exhaustive screening + hybrid FTS5/MiniLM RAG for topic search, `2015+` & `N >= 51` rules, intervention-role disambiguation, and why `SYN008` includes while `SYN003` holds for human review (`178 passed, 1 skipped`, `evaluate` `1.0000`).
-3. **Minute 3:00–4:30 — Evidence Registry, Critic & Error Hardening (`evidence_registry.py`, `critic.py`, `email_renderer.py`):** Show citation/stat validation, zero-claim disclosure, HTTP 400 JSON-mode fix, HTTP 429 degraded semantic audit handling, and the `p < 0.0001` textual statistics preservation fix.
-4. **Minute 4:30–6:30 — Live Query 3 Run (`run-live`):** Execute the Query 3 PowerShell command live against NCBI PubMed + Groq, inspect real-time retrieved PMIDs, `NEEDS_REVIEW` vs. `EXCLUDE` rationales, and stop safely at `AWAITING_APPROVAL` with `email_sent: false`.
-5. **Minute 6:30–8:30 — Human Approval Gate, Idempotent Ledger & HTML Email (`approval.py`, `store.py`, `gmail.py`):** Walk through SHA-256 payload digest verification (covering both plain-text + HTML), edit invalidation, `DeliveryLedger` `SENDING`/`UNKNOWN` non-retry guarantees, and show the rendered HTML email delivered in the approved Gmail demo.
-6. **Minute 8:30–10:00 — Quality Gates & Q&A:** Summarize automated verification (`pytest`, `ruff`, `mypy --strict`), honest limitations (abstract-only PubMed, optional semantic fallback), and security hygiene (`.gitignore`, `.secrets/`).
-
----
-
 ## Repository Layout
 
 - `prompts/README.md` — Index of inline agent prompt locations, Pydantic schemas, and untrusted-evidence safety boundaries.
